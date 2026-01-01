@@ -1,0 +1,69 @@
+# -------------------------- 1. CMake 构建产物（核心忽略项） --------------------------
+# CMake生成的构建目录（通常手动创建的build文件夹，存储编译后的可执行文件、库文件等）
+build/
+# CMake自动生成的临时文件
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+# MinGW Makefiles生成的产物
+mingw32-make.make
+*.cmake
+
+# -------------------------- 2. Conan 依赖配置与产物 --------------------------
+# Conan安装依赖后生成的目录
+conan/
+# Conan生成的工具链、依赖配置文件
+conan_toolchain.cmake
+conan_install.lock
+*.conaninfo.txt
+*.conanfile.lock
+# Conan 2.x 生成的配置目录
+CMakeDeps/
+CMakeToolchain/
+.conan/
+
+# -------------------------- 3. C++ 编译产物 --------------------------
+# 可执行文件（Windows：.exe，Linux/Mac：无后缀）
+*.exe
+# 目标文件（编译后的中间文件，.o/.obj）
+*.o
+*.obj
+# 静态库/动态库
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+# 调试文件
+*.pdb
+*.dSYM/
+# 编译日志
+*.log
+
+# -------------------------- 4. VSCode 编辑器缓存 --------------------------
+# VSCode配置目录（存储调试、任务配置等，可根据需求选择是否忽略：若团队共享配置，可删除此条目）
+.vscode/
+# VSCode临时缓存
+*.code-workspace
+.history/
+*.swp
+*.swo
+
+# -------------------------- 5. 其他通用忽略项 --------------------------
+# 系统临时文件
+*.tmp
+*.temp
+# 日志文件
+*.log
+# 压缩包
+*.zip
+*.rar
+*.7z
+# 本地配置文件（个人自定义配置，无需提交）
+*.local
+*.env

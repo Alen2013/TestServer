@@ -1,0 +1,8 @@
+[requires]
+gtest/1.14.0  # GTest版本，可根据需求修改
+fmt/10.0.0
+spdlog/1.11.0
+
+[generators]
+CMakeDeps  # 生成CMake可识别的依赖配置
+CMakeToolchain  # 生成适配Conan的CMake工具链配置
